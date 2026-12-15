@@ -1,0 +1,12 @@
+{
+  "services": {
+    "storefront": ["cart-api", "catalog-api"],
+    "cart-api": ["orders-db", "queue"],
+    "catalog-api": ["catalog-db"],
+    "order-worker": ["orders-db", "queue"],
+    "orders-db": [],
+    "catalog-db": [],
+    "queue": [],
+    "docs": []
+  }
+}
